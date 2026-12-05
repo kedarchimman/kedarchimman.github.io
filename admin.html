@@ -1,0 +1,274 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Login | Kedarnath Chimman</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        body.admin-login-page {
+            min-height: 100vh;
+            margin: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 24px;
+            box-sizing: border-box;
+            background:
+                radial-gradient(circle at 15% 20%, rgba(99, 102, 241, 0.16), transparent 35%),
+                radial-gradient(circle at 85% 80%, rgba(59, 130, 246, 0.13), transparent 35%),
+                #090b12;
+            color: #f1f5f9;
+            font-family: Inter, sans-serif;
+        }
+
+        .login-wrapper {
+            width: 100%;
+            max-width: 430px;
+        }
+
+        .login-brand {
+            text-align: center;
+            margin-bottom: 28px;
+        }
+
+        .login-logo {
+            width: 58px;
+            height: 58px;
+            margin: 0 auto 18px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 17px;
+            background: linear-gradient(135deg, #6366f1, #3b82f6);
+            color: white;
+            font-size: 23px;
+            font-weight: 800;
+            box-shadow: 0 8px 35px rgba(99, 102, 241, 0.3);
+        }
+
+        .login-brand h1 {
+            margin: 0 0 9px;
+            font-size: 27px;
+            font-weight: 700;
+            letter-spacing: -0.7px;
+        }
+
+        .login-brand p {
+            margin: 0;
+            color: #94a3b8;
+            font-size: 14px;
+        }
+
+        .login-card {
+            padding: 36px;
+            border: 1px solid rgba(148, 163, 184, 0.15);
+            border-radius: 20px;
+            background: rgba(17, 24, 39, 0.82);
+            backdrop-filter: blur(18px);
+            box-shadow: 0 25px 80px rgba(0, 0, 0, 0.4);
+        }
+
+        .login-card h2 {
+            margin: 0 0 8px;
+            font-size: 21px;
+        }
+
+        .login-subtitle {
+            margin: 0 0 28px;
+            color: #94a3b8;
+            font-size: 13px;
+        }
+
+        .login-card label {
+            display: block;
+            margin-bottom: 9px;
+            color: #cbd5e1;
+            font-size: 13px;
+            font-weight: 600;
+        }
+
+        .login-card input {
+            width: 100%;
+            height: 48px;
+            padding: 0 14px;
+            box-sizing: border-box;
+            border: 1px solid #334155;
+            border-radius: 10px;
+            outline: none;
+            background: #0b1220;
+            color: #f8fafc;
+            font-size: 14px;
+            transition: border-color 0.2s, box-shadow 0.2s;
+        }
+
+        .login-card input:focus {
+            border-color: #818cf8;
+            box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.15);
+        }
+
+        .login-card input::placeholder {
+            color: #64748b;
+        }
+
+        .login-field {
+            margin-bottom: 21px;
+        }
+
+        .password-wrapper {
+            position: relative;
+        }
+
+        .password-wrapper input {
+            padding-right: 65px;
+        }
+
+        .toggle-password {
+            position: absolute;
+            top: 50%;
+            right: 12px;
+            transform: translateY(-50%);
+            border: none;
+            background: transparent;
+            color: #818cf8;
+            font-size: 12px;
+            font-weight: 600;
+            cursor: pointer;
+        }
+
+        .login-button {
+            width: 100%;
+            height: 49px;
+            margin-top: 5px;
+            border: none;
+            border-radius: 10px;
+            background: linear-gradient(100deg, #6366f1, #3b82f6);
+            color: white;
+            font-size: 14px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        .login-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 25px rgba(99, 102, 241, 0.3);
+        }
+
+        .login-button:disabled {
+            opacity: 0.65;
+            cursor: not-allowed;
+            transform: none;
+        }
+
+        #loginMessage {
+            min-height: 18px;
+            margin: 16px 0 0;
+            color: #f87171;
+            font-size: 13px;
+            text-align: center;
+        }
+
+        .login-footer {
+            margin-top: 25px;
+            color: #64748b;
+            font-size: 12px;
+            text-align: center;
+        }
+
+        @media (max-width: 480px) {
+            .login-card {
+                padding: 27px 22px;
+            }
+
+            .login-brand h1 {
+                font-size: 24px;
+            }
+        }
+    </style>
+</head>
+
+<body class="admin-login-page">
+
+    <main class="login-wrapper">
+
+        <div class="login-brand">
+            <div class="login-logo">KC</div>
+            <h1>Portfolio Admin</h1>
+            <p>Manage your portfolio from one place.</p>
+        </div>
+
+        <div class="login-card">
+            <h2>Welcome Back</h2>
+            <p class="login-subtitle">
+                Sign in to access your admin dashboard.
+            </p>
+
+            <form id="loginForm">
+
+                <div class="login-field">
+                    <label for="email">Email Address</label>
+                    <input
+                        type="email"
+                        id="email"
+                        placeholder="Enter your email"
+                        autocomplete="username"
+                        required
+                    >
+                </div>
+
+                <div class="login-field">
+                    <label for="password">Password</label>
+
+                    <div class="password-wrapper">
+                        <input
+                            type="password"
+                            id="password"
+                            placeholder="Enter your password"
+                            autocomplete="current-password"
+                            required
+                        >
+
+                        <button
+                            type="button"
+                            class="toggle-password"
+                            id="togglePassword"
+                        >
+                            Show
+                        </button>
+                    </div>
+                </div>
+
+                <button type="submit" class="login-button">
+                    Sign In to Dashboard
+                </button>
+
+                <p id="loginMessage" role="status" aria-live="polite"></p>
+
+            </form>
+        </div>
+
+        <div class="login-footer">
+            © 2026 Kedarnath Chimman · Admin Access
+        </div>
+
+    </main>
+
+    <script>
+        const passwordInput = document.getElementById("password");
+        const togglePassword = document.getElementById("togglePassword");
+
+        togglePassword.addEventListener("click", () => {
+            const isPassword = passwordInput.type === "password";
+
+            passwordInput.type = isPassword ? "text" : "password";
+            togglePassword.textContent = isPassword ? "Hide" : "Show";
+        });
+    </script>
+
+    <script type="module" src="admin.js"></script>
+
+</body>
+</html>

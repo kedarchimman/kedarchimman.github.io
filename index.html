@@ -52,143 +52,125 @@
   </header>
 
   <main id="home">
-    <section class="hero section container">
+   
+<section class="hero section container" id="home">
 
-      <div class="hero-visual reveal reveal-delay">
-        <div class="orbit orbit-one"></div>
-        <div class="orbit orbit-two"></div>
-        <div class="profile-card tilt-card">
-          <div class="profile-avatar">
-             <img src="assets/profile.jpg" alt="Kedarnath Chimman">
-          </div>
-          <div class="profile-name">Kedarnath Chimman</div>
-          <div class="profile-role">Cloud & DevOps Engineer</div>
-          <div class="tech-cloud">
-            <span>AWS</span><span>Linux</span><span>Docker</span><span>K8s</span><span>CI/CD</span><span>Python</span>
-          </div>
-        </div>
-        <div class="floating-chip chip-aws">☁ AWS</div>
-        <div class="floating-chip chip-k8s">◈ Kubernetes</div>
-        <div class="floating-chip chip-docker">◉ Docker</div>
+  <div class="hero-visual reveal reveal-delay">
+    <div class="orbit orbit-one"></div>
+    <div class="orbit orbit-two"></div>
+
+    <div class="profile-card tilt-card">
+      <div class="profile-avatar">
+        <img id="heroProfileImage" src="assets/profile.jpg" alt="Kedarnath Chimman">
       </div>
-      
-      <div class="hero-copy reveal">
-        <p class="eyebrow"><span class="pulse-dot"></span> Cloud • DevOps • Software</p>
-        <h1>Hi, I'm <span>Kedarnath</span><br />Chimman.</h1>
-        <div class="role-line">
-          <span>Cloud & DevOps Engineer</span>
-          <span class="typed-caret" aria-hidden="true">|</span>
-        </div>
-        <p class="hero-text">
-          Computer Science Engineering graduate currently working in Cloud
-          and DevOps, with hands-on experience in AWS, Linux, Docker,
-          Docker Compose and CI/CD automation. Focused on application
-          deployment, cloud infrastructure, containerization and
-          deployment automation.
-        </p>      
-        <div class="hero-actions">
-          <a class="btn btn-primary magnetic" href="#projects">View My Projects <span>↗</span></a>
-          <a class="btn btn-secondary magnetic" href="Kedarnath-Chimman-Resume.pdf" download>Download Resume <span>↓</span></a>
-        </div>
-        <div class="socials">
-          <a href="https://github.com/kedarchimman" target="_blank" rel="noreferrer">GitHub</a>
-          <a href="https://www.linkedin.com/in/kedarnath-chimman/" target="_blank" rel="noreferrer">LinkedIn</a>
-          <a href="mailto:chimmankedarnath1805@gmail.com">Email</a>
-        </div>
+      <div class="profile-name" id="heroProfileName">Kedarnath Chimman</div>
+      <div class="profile-role" id="heroProfileRole">Cloud & DevOps Engineer</div>
+      <div class="tech-cloud" id="heroSkillPills">
+        <span>AWS</span><span>Linux</span><span>Docker</span><span>K8s</span><span>CI/CD</span><span>Python</span>
       </div>
-    </section>
+    </div>
 
-    <section id="about" class="section container">
-      <div class="section-heading reveal"><span class="section-number">01</span><h2>About Me</h2></div>
-      <div class="about-grid">
-        <div class="about-copy glass reveal">
-  <p>
-    I am a Computer Science Engineering graduate currently working
-    as a Junior DevOps Engineer, focused on Cloud Infrastructure,
-    application deployment and automation.
-  </p>
-
-  <p>
-    My hands-on experience includes AWS services such as EC2, S3,
-    IAM, VPC, RDS and ECR, along with Linux, Docker, Docker Compose,
-    GitHub Actions, CI/CD pipelines and deployment troubleshooting.
-  </p>
-
-  <div class="traits">
-    <span>Problem Solving</span>
-    <span>Teamwork</span>
-    <span>Continuous Learning</span>
-    <span>Critical Thinking</span>
-  </div>
-</div>
-
-        <div class="about-stat-grid reveal reveal-delay">
-
-  <div class="stat glass">
-    <strong>AWS</strong>
-    <span>Cloud Infrastructure</span>
+    <div class="floating-chip chip-aws" id="heroBadge1">☁ AWS</div>
+    <div class="floating-chip chip-k8s" id="heroBadge2">◈ Kubernetes</div>
+    <div class="floating-chip chip-docker" id="heroBadge3">◉ Docker</div>
   </div>
 
-  <div class="stat glass">
-    <strong>Docker</strong>
-    <span>Containerization</span>
+  <div class="hero-copy reveal">
+    <p class="eyebrow">
+      <span class="pulse-dot"></span>
+      <span id="heroEyebrowText">Cloud • DevOps • Software</span>
+    </p>
+
+    <h1>Hi, I'm <span id="heroHeadingName">Kedarnath</span><br />Chimman.</h1>
+
+    <div class="role-line">
+      <span id="heroMainRole">Cloud & DevOps Engineer</span>
+      <span class="typed-caret" aria-hidden="true">|</span>
+    </div>
+
+    <p class="hero-text" id="heroMainDescription">
+      Computer Science Engineering graduate currently working in Cloud
+      and DevOps, with hands-on experience in AWS, Linux, Docker,
+      Docker Compose and CI/CD automation. Focused on application
+      deployment, cloud infrastructure, containerization and
+      deployment automation.
+    </p>
+
+    <div class="hero-actions">
+      <a class="btn btn-primary magnetic" href="#projects">
+        View My Projects <span>↗</span>
+      </a>
+      <a class="btn btn-secondary magnetic" id="heroResumeButton" href="#" target="_blank">
+        Download Resume <span>↓</span>
+      </a>
+    </div>
+
+    <div class="socials">
+      <a id="heroGithubLink" href="https://github.com/kedarchimman" target="_blank" rel="noreferrer">GitHub</a>
+      <a id="heroLinkedinLink" href="https://www.linkedin.com/in/kedarnath-chimman/" target="_blank" rel="noreferrer">LinkedIn</a>
+      <a id="heroEmailLink" href="mailto:chimmankedarnath1805@gmail.com">Email</a>
+    </div>
   </div>
 
-  <div class="stat glass">
-    <strong>CI/CD</strong>
-    <span>Deployment Automation</span>
+</section>
+
+   
+<section id="about" class="section container">
+  <div class="section-heading reveal">
+    <span class="section-number">01</span>
+    <h2 id="about-heading">About Me</h2>
   </div>
 
-  <div class="stat glass">
-    <strong>7.92</strong>
-    <span>B.Tech CGPA / 10</span>
+  <div class="about-grid">
+    <div class="about-copy glass reveal">
+
+      <div id="about-description">
+        <p>Loading About information...</p>
+      </div>
+
+      <div class="traits">
+        <span>Problem Solving</span>
+        <span>Teamwork</span>
+        <span>Continuous Learning</span>
+        <span>Critical Thinking</span>
+      </div>
+    </div>
+
+    <div class="about-stat-grid reveal reveal-delay">
+
+      <div class="stat glass">
+        <strong>AWS</strong>
+        <span>Cloud Infrastructure</span>
+      </div>
+
+      <div class="stat glass">
+        <strong>Docker</strong>
+        <span>Containerization</span>
+      </div>
+
+      <div class="stat glass">
+        <strong>CI/CD</strong>
+        <span>Deployment Automation</span>
+      </div>
+
+      <div class="stat glass">
+        <strong>7.92</strong>
+        <span>B.Tech CGPA / 10</span>
+      </div>
+
+    </div>
   </div>
-</div>
-    </section>
+</section>
 
-    <section id="skills" class="section container">
-      <div class="section-heading reveal"><span class="section-number">02</span><h2>Skills</h2></div>
-      
-<div class="skills-grid">
-  <article class="skill-card glass tilt-card reveal">
-    <div class="skill-icon">☁</div>
-    <h3>Cloud & AWS</h3>
-    <p>EC2, S3, IAM, VPC, RDS, ECR, SSM</p>
-  </article>
+   
+<section id="skills" class="section container">
+  <div class="section-heading reveal">
+    <span class="section-number">02</span>
+    <h2>Skills</h2>
+  </div>
 
-  <article class="skill-card glass tilt-card reveal reveal-delay">
-    <div class="skill-icon">∞</div>
-    <h3>DevOps & CI/CD</h3>
-    <p>Git, GitHub, GitHub Actions, CI/CD Pipelines, SonarQube</p>
-  </article>
-
-  <article class="skill-card glass tilt-card reveal">
-    <div class="skill-icon">◈</div>
-    <h3>Containers & Orchestration</h3>
-    <p>Docker, Docker Compose, Kubernetes</p>
-  </article>
-
-  <article class="skill-card glass tilt-card reveal reveal-delay">
-    <div class="skill-icon">&lt;/&gt;</div>
-    <h3>Programming</h3>
-    <p>Python, FastAPI, SQL, React, Vue.js</p>
-  </article>
-
-  <article class="skill-card glass tilt-card reveal">
-    <div class="skill-icon">▥</div>
-    <h3>Databases</h3>
-    <p>PostgreSQL, MySQL</p>
-  </article>
-
-  <article class="skill-card glass tilt-card reveal reveal-delay">
-    <div class="skill-icon">⌁</div>
-    <h3>Infrastructure & Tools</h3>
-    <p>Linux, Terraform, AWS SSM, IAM, Git</p>
-  </article>
-</div>
-
-    </section>
-
+  <div class="skills-grid" id="skills-grid"></div>
+</section>
     
 <section id="projects" class="section container">
 
@@ -197,8 +179,7 @@
     <h2>Projects</h2>
   </div>
 
-  <div class="projects-grid">
-
+<div class="projects-grid" id="projects-grid">
     <!-- PROJECT 01 -->
     <article class="project-card glass tilt-card reveal">
 
@@ -425,6 +406,7 @@
 
 
     
+
 <section id="experience" class="section container">
 
   <div class="section-heading reveal">
@@ -432,202 +414,25 @@
     <h2>Experience</h2>
   </div>
 
-  <div class="timeline">
+  <div class="timeline" id="experience-timeline"></div>
 
-    <!-- CURRENT ROLE -->
-    <div class="timeline-item reveal">
-      <span class="timeline-dot"></span>
-
-      <div class="timeline-card glass">
-
-        <div class="timeline-meta">
-          August 2026 – Present
-        </div>
-
-        <h3>Junior DevOps Engineer</h3>
-
-        <h4>Two Elephants Technologies LLP</h4>
-
-        <ul>
-          <li>
-            Support deployment and troubleshooting of containerized
-            services on Linux using Docker and Docker Compose, including
-            environment configuration, ports, networks and service connectivity.
-          </li>
-
-          <li>
-            Work on GitHub Actions CI/CD workflows covering backend tests,
-            security checks, Docker image builds and pushes to Amazon ECR,
-            and EC2 deployment through AWS Systems Manager (SSM).
-          </li>
-
-          <li>
-            Configure AWS deployment access using IAM roles and GitHub
-            Actions OIDC, and work with AWS services including EC2, ECR,
-            S3, VPC and IAM policies.
-          </li>
-
-          <li>
-            Work with SonarQube to review code-quality findings, including
-            bugs, vulnerabilities, code smells and security hotspots.
-          </li>
-
-          <li>
-            Gain practical exposure to PCI DSS and non-PCI DSS environments,
-            focusing on secure deployment, network isolation and
-            infrastructure security for banking applications.
-          </li>
-
-          <li>
-            Work on DNS and TLS/SSL configuration and troubleshoot
-            deployment and environment-related issues.
-          </li>
-        </ul>
-
-      </div>
-    </div>
-
-
-    <!-- PREVIOUS INTERNSHIP -->
-    <div class="timeline-item reveal reveal-delay">
-      <span class="timeline-dot"></span>
-
-      <div class="timeline-card glass">
-
-        <div class="timeline-meta">
-          March 2026 – July 2026 · 4 Months
-        </div>
-
-        <h3>
-          Junior Software Developer & Junior DevOps Engineer — Intern
-        </h3>
-
-        <h4>Two Elephants Technologies LLP</h4>
-
-        <ul>
-          <li>
-            Worked with AWS cloud services, Linux and Docker for
-            application deployment and infrastructure configuration.
-          </li>
-
-          <li>
-            Performed deployment activities, troubleshooting and
-            cloud infrastructure configuration.
-          </li>
-
-          <li>
-            Built and worked with automated CI/CD pipelines using
-            GitHub Actions.
-          </li>
-
-          <li>
-            Worked with EC2, RDS, S3, VPC, Docker, GitHub Actions,
-            Vercel, Render and Supabase.
-          </li>
-
-          <li>
-            Contributed to frontend and backend development for
-            web-based applications and collaborated with project
-            teams on application functionality.
-          </li>
-        </ul>
-
-      </div>
-    </div>
-
-  </div>
 </section>
 
-
-    <section id="education" class="section container">
+   
+<section id="education" class="section container">
 
   <div class="section-heading reveal">
     <span class="section-number">05</span>
     <h2>Education</h2>
   </div>
 
-  <!-- B.Tech -->
-  <div class="education-card glass reveal">
-
-    <div>
-      <span class="education-year">2022 – 2026</span>
-
-      <h3>
-        B.Tech — Computer Science & Engineering
-      </h3>
-
-      <p>
-        Dr. Babasaheb Ambedkar Technological University, Lonere,
-        Maharashtra
-      </p>
-    </div>
-
-    <div class="education-grade">
-      <strong>7.92</strong>
-      <span>CGPA / 10</span>
-    </div>
-
-  </div>
-
-  <!-- 12th and 10th -->
-
-  <div class="education-secondary-grid reveal reveal-delay">
-
-  <!-- 12th -->
-  <div class="education-secondary glass">
-
-    <div class="education-secondary-info">
-
-      <span class="education-year">
-        2022
-      </span>
-
-      <h3>12th Science</h3>
-
-      <p>
-        Dayanand College of Arts and Science, Solapur
-      </p>
-
-    </div>
-
-    <div class="education-secondary-grade">
-      <strong>55.50%</strong>
-      <span>Percentage</span>
-    </div>
-
-  </div>
-
-
-  <!-- 10th -->
-  <div class="education-secondary glass">
-
-    <div class="education-secondary-info">
-
-      <span class="education-year">
-        2020
-      </span>
-
-      <h3>10th</h3>
-
-      <p>
-        Padmashri Sumatibai English Medium Technical High School,
-        Solapur
-      </p>
-
-    </div>
-
-    <div class="education-secondary-grade">
-      <strong>80.20%</strong>
-      <span>Percentage</span>
-    </div>
-
-  </div>
-
-</div>
+  <div id="education-container"></div>
 
 </section>
 
-    <section id="resume" class="section container">
+
+    
+<section id="resume" class="section container">
 
   <div class="section-heading reveal">
     <span class="section-number">06</span>
@@ -652,8 +457,9 @@
     <div class="resume-actions">
 
       <a
+        id="viewResumeButton"
         class="btn btn-secondary magnetic"
-        href="Kedarnath-Chimman-Resume.pdf"
+        href="#"
         target="_blank"
         rel="noreferrer"
       >
@@ -662,8 +468,9 @@
       </a>
 
       <a
+        id="downloadResumeButton"
         class="btn btn-primary magnetic"
-        href="Kedarnath-Chimman-Resume.pdf"
+        href="#"
         download
       >
         Download PDF
@@ -676,6 +483,7 @@
 
 </section>
 
+
 <section id="contact" class="section container">
 
   <div class="section-heading reveal">
@@ -686,51 +494,55 @@
   <div class="contact-grid">
 
     <!-- LEFT SIDE -->
-    <div class="contact-copy reveal">
+<div class="contact-copy reveal">
 
-      <span class="eyebrow">
-        Get In Touch
-      </span>
+  <span class="eyebrow" id="contactEyebrowText">
+    Get In Touch
+  </span>
 
-      <h3>
-        Let's build something useful.
-      </h3>
+  <h3 id="contactHeadingText">
+    Let's build something useful.
+  </h3>
 
-      <p>
-        I'm open to connecting about Cloud, DevOps, software development,
-        deployment, automation and practical technical projects.
-      </p>
+  <p id="contactDescriptionText">
+    I'm open to connecting about Cloud, DevOps, software development,
+    deployment, automation and practical technical projects.
+  </p>
 
-      <div class="contact-links">
+  <div class="contact-links">
 
-        <a href="mailto:chimmankedarnath1805@gmail.com">
-          Email
-        </a>
+    <a id="contactEmailLink" href="mailto:chimmankedarnath1805@gmail.com">
+      Email
+    </a>
 
-        <a
-          href="https://www.linkedin.com/in/kedarnath-chimman/"
-          target="_blank"
-          rel="noreferrer"
-        >
-          LinkedIn
-        </a>
+    <a
+      id="contactLinkedinLink"
+      href="https://www.linkedin.com/in/kedarnath-chimman/"
+      target="_blank"
+      rel="noreferrer"
+    >
+      LinkedIn
+    </a>
 
-        <a
-          href="https://github.com/kedarchimman"
-          target="_blank"
-          rel="noreferrer"
-        >
-          GitHub
-        </a>
+    <a
+      id="contactGithubLink"
+      href="https://github.com/kedarchimman"
+      target="_blank"
+      rel="noreferrer"
+    >
+      GitHub
+    </a>
 
-      </div>
+  </div>
 
-      <div class="contact-status">
-        <span class="status-dot"></span>
-        Open to professional opportunities & collaborations
-      </div>
+  <div class="contact-status">
+    <span class="status-dot"></span>
+    <span id="contactStatusText">
+      Open to professional opportunities & collaborations
+    </span>
+  </div>
 
-    </div>
+</div>
 
 
     <!-- RIGHT SIDE -->

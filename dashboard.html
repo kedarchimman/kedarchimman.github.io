@@ -1,0 +1,97 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Admin | Kedarnath Chimman</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body class="admin-body">
+
+<div class="admin-layout">
+
+    <aside class="admin-sidebar">
+        <div class="admin-brand">
+            <div class="admin-brand-icon">K</div>
+            <div>
+                <h2>Portfolio</h2>
+                <span>ADMIN PANEL</span>
+            </div>
+        </div>
+
+        <div class="admin-nav-label">MANAGEMENT</div>
+
+        <nav class="admin-menu">
+            <button data-section="overview" class="active">
+                <span>▦</span> Overview
+            </button>
+            <button data-section="about">
+                <span>◉</span> About
+            </button>
+            <button data-section="hero">
+                <span>⌂</span> Hero Section
+            </button>
+            <button data-section="contact">
+                <span>✉</span> Contact Section
+            </button>
+            <button data-section="skills">
+                <span>✦</span> Skills
+            </button>
+            <button data-section="projects">
+                <span>▣</span> Projects
+            </button>
+            <button data-section="experience">
+                <span>▤</span> Experience
+            </button>
+            <button data-section="education">
+                <span>▧</span> Education
+            </button>
+            <button data-section="resume">
+                <span>▱</span> Resume
+            </button>
+        </nav>
+
+        <div class="admin-sidebar-bottom">
+            <a href="index.html" target="_blank">↗ View Portfolio</a>
+            <button id="logoutButton">⇥ Logout</button>
+        </div>
+    </aside>
+
+    <main class="admin-main">
+
+        <header class="admin-topbar">
+            <div>
+                <span class="admin-breadcrumb">Portfolio / Admin</span>
+                <h1 id="adminPageTitle">Overview</h1>
+            </div>
+
+            <div class="admin-profile">
+                <div class="admin-avatar">K</div>
+                <div>
+                    <strong>Kedarnath Chimman</strong>
+                    <span>Administrator</span>
+                </div>
+            </div>
+        </header>
+
+        <section class="admin-content" id="dashboardContent">
+
+            <div id="sectionContent">
+                <p>Dashboard is ready.</p>
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+<script type="module" src="dashboard.js"></script>
+
+</body>
+</html>
